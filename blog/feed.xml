@@ -5,7 +5,47 @@
     <link>https://ko.beequation.com/blog/</link>
     <description>Beequation의 소식, 수학 아이디어와 새로운 가이드를 만나 보세요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 06 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://ko.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>두 자리 수 곱셈 암산: 성인을 위한 네 가지 방법과 연습 문제</title>
+      <link>https://ko.beequation.com/learn/multiply-two-digit-numbers-mentally.html?utm_source=rss</link>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <description>두 자리 수 곱셈을 머릿속으로 계산하는 네 가지 방법을 알아보세요. 수 가르기, 몇십으로 바꾸고 고치기, 두 배와 절반, 제곱 활용을 풀이와 정답으로 연습해요.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://ko.beequation.com/learn/multiply-two-digit-numbers-mentally.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>수학 먼저 다 푼 학생 활동: 학년별 퍼즐과 정답</title>
+      <link>https://ko.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+      <description>수학을 먼저 끝낸 학생에게 바로 주는 초등 수학 퍼즐 활동지예요. 유치원 만 5세반부터 초등 6학년까지, 복사할 문제와 힌트, 추가 질문, 검산한 정답을 모았어요.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://ko.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>무료 초등 수학 학습지: 큰 글씨·읽기 편한 PDF·점자 고르기</title>
+      <link>https://ko.beequation.com/learn/accessible-maths-worksheets.html?utm_source=rss</link>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+      <description>큰 글씨 수학 학습지, 읽기 편한 PDF, 한국어 점자 BRF와 유니코드, 촉각 그림, EPUB 3를 고르는 방법이에요. 인쇄 준비와 점자 교정 여부, 정답이 있는 연습까지 확인하세요.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://ko.beequation.com/learn/accessible-maths-worksheets.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>암산 잘하는 법: 성인을 위한 계산 방법과 하루 5분 연습</title>
+      <link>https://ko.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+      <description>성인 암산 연습은 수에 맞는 방법을 고르는 데서 시작해요. 덧셈·뺄셈·곱셈·나눗셈 풀이, 하루 5분 연습 순서와 정답이 있는 문제로 차근차근 익혀 보세요.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://ko.beequation.com/learn/get-faster-at-mental-maths.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
   </channel>
 </rss>
